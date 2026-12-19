@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nzuri Organic - Luxe Candles & Gift Hampers</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:Georgia,serif}body{background:#f7f1e8;color:#4a2c2a}
+header{position:sticky;top:0;background:rgba(247,241,232,.92);backdrop-filter:blur(10px);padding:16px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5d5c5;z-index:5}
+.logo{font-size:26px;letter-spacing:3px}.logo span{color:#b07d7d}
+.btn{background:#7a3b3b;color:#fff;border:0;padding:12px 22px;border-radius:30px;cursor:pointer;text-decoration:none;display:inline-block;font-family:Arial}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:60px 5%}
+.hero h1{font-size:56px;line-height:1.1;font-weight:500}.hero p{font-family:Arial;color:#7a5c58;margin:20px 0;line-height:1.7}
+.hero img{width:100%;border-radius:28px;aspect-ratio:4/5;object-fit:cover}
+section{padding:50px 5%}h2{font-size:38px;font-weight:500;margin-bottom:8px}.sub{font-family:Arial;color:#7a5c58;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(74,44,42,.08)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}.card div{padding:18px}.card p{font-family:Arial;color:#7a5c58;font-size:14px;margin:8px 0 14px;line-height:1.6}
+.band{background:#7a3b3b;color:#f7f1e8;border-radius:28px;padding:44px}.band p{font-family:Arial;line-height:1.8;max-width:760px}
+footer{padding:36px 5%;font-family:Arial;color:#7a5c58;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:40px}}
+</style></head><body>
+<header><div class="logo">NZURI <span>ORGANIC</span></div><a class="btn" href="https://wa.me/917900120867?text=Hi%20Nzuri%20Organic%2C%20I%20want%20to%20order">Order on WhatsApp</a></header>
+<div class="hero"><div><p style="letter-spacing:3px;color:#b07d7d">PREMIUM SOY WAX CANDLES</p><h1>Luxe candles &amp; gift hampers, hand-poured in Mumbai.</h1><p>Premium soy wax candles, festive hampers, corporate gifting, bulk orders and white labelling. Customised for weddings, birthdays, baby showers and return favours. Shipping pan-India.</p><a class="btn" href="#shop">Shop the collection</a></div><img src="assets/img1.webp" alt="Nzuri Organic candles"></div>
+<section id="shop"><h2>The Collection</h2><p class="sub">Price on request. Tap order and we will confirm on WhatsApp.</p><div class="grid" id="grid"></div></section>
+<section><div class="band"><h2>Corporate, bulk &amp; white labelling</h2><p>Custom hampers for teams and events, return favours in bulk, and white-label candles for your brand. Every piece is hand-poured and customisable, affordable luxury for every occasion.</p><br><a class="btn" style="background:#f7f1e8;color:#7a3b3b" href="https://wa.me/917900120867?text=Hi%2C%20I%20want%20a%20bulk%20%2F%20corporate%20order">Ask for bulk pricing</a></div></section>
+<section><h2>How to order</h2><p class="sub">1. Pick your candle or hamper &nbsp; 2. Order on WhatsApp &nbsp; 3. We confirm and dispatch in 5-6 working days, shipping pan-India.</p></section>
+<footer><span>Nzuri Organic, Mumbai | nzuriorganic.care@gmail.com</span><span>Made by <a href="https://visuark.vercel.app" style="color:#7a3b3b">Visuark</a> with love</span></footer>
+<script>
+const P=[["Luxury Gift Hamper","Candles, dry fruits and festive treats in a luxe box.","assets/img1.webp"],["Mithai Candles","Motichoor ladoo, kaju katli and modak candles.","assets/img2.webp"],["Lotus Urli Candle","Hand-poured urli candles for festive decor.","assets/img3.webp"],["Wax Sachets & Jar Candles","Closet fresheners and scented jar candles.","assets/img4.webp"],["Diwali Hamper","Premium festive hamper with oudh candle and diyas.","assets/img1.webp"],["Baby Announcement Hamper","Customised hamper with sachets and chocolates.","assets/img4.webp"],["Corporate Gifting","Bulk hampers customised for your team.","assets/img2.webp"],["White Labelling","Your brand, our hand-poured soy candles.","assets/img3.webp"]];
+document.getElementById('grid').innerHTML=P.map(p=>`<div class="card"><img src="${p[2]}" alt="${p[0]}"><div><h3>${p[0]}</h3><p>${p[1]}</p><a class="btn" href="https://wa.me/917900120867?text=${encodeURIComponent('Hi Nzuri Organic, I want to order: '+p[0])}">Order on WhatsApp</a></div></div>`).join('');
+</script></body></html>
